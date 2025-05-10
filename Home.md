@@ -35,9 +35,8 @@
 - [第16回 ミーティングメモ](https://github.com/fukuirb/meetup/wiki/%E7%AC%AC16%E5%9B%9E-%E3%83%9F%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%A1%E3%83%A2)
 - [第17回 ミーティングメモ](https://github.com/fukuirb/meetup/wiki/%E7%AC%AC17%E5%9B%9E-%E3%83%9F%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%A1%E3%83%A2)
 - [第18回 ミーティングメモ](https://github.com/fukuirb/meetup/wiki/%E7%AC%AC18%E5%9B%9E-%E3%83%9F%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%A1%E3%83%A2)
-- [第19回 ミーティングメモ](https://github.com/fukuirb/meetup/wiki/%E7%AC%AC19%E5%9B%9E-%E3%83%9F%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%A1%E3%83%A2)
-- [[第20回 ミーティングメモ]]
-- [[第21回 ミーティングメモ]]
+- [第20回 ミーティングメモ](https://github.com/fukuirb/meetup/wiki/%E7%AC%AC20%E5%9B%9E-%E3%83%9F%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%A1%E3%83%A2)
+- [第21回 ミーティングメモ](https://github.com/fukuirb/meetup/wiki/%E7%AC%AC21%E5%9B%9E-%E3%83%9F%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%A1%E3%83%A2)
 - [[第22回 ミーティングメモ]]
 - [[第23回 ミーティングメモ]]
 - [[第24回 ミーティングメモ]]
